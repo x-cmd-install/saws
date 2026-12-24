@@ -26,3 +26,15 @@
   status: outdated
   maintainers:
     - fallback-mnt-spack@repology
+- repo: vaur
+  srcname: saws
+  binname: saws
+  visiblename: saws
+  version: "20260503"
+  origversion: 20260503-2
+  status: newest
+  summary: 'Scientific Application Web Server: monitor and steer running programs (such as PETSc) from a web browser'
+  maintainers:
+    - medaminezghal@aur
+  licenses:
+    - MIT
